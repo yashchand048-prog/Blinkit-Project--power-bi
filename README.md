@@ -85,14 +85,7 @@ The dataset includes Blinkit retail information such as:
 
 ## 📷 Dashboard Preview
 
-> Add screenshots of your dashboard here.
-
-Example:
-
-* Executive Dashboard
-* Sales Performance
-* Product Category Analysis
-* Outlet Performance
+<img width="1124" height="565" alt="Blinkit Analysis Dashboard" src="https://github.com/user-attachments/assets/2556cf58-6b14-4e88-b2dd-2de2538edaa1" />
 
 ---
 
@@ -138,6 +131,6 @@ Example:
 
 **Yash Chand**
 
-Aspiring Data Analyst | Power BI | SQL | Excel | Python | AI-Assisted Analytics
+Data Analyst | Power BI | SQL | Excel | Python | AI-Assisted Analytics
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
